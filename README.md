@@ -8,9 +8,9 @@ on a Friday afternoon.
 
 ## The line
 
-> I deleted the production database at 4:47 PM on a Friday, but my backup job only runs on Mondays — so technically the data is just on its weekend too.
+> I dropped the production database at 4:47 PM on a Friday, but my backup job only runs on Mondays — so technically the data is just taking the weekend off too.
 
-150 characters, one line, UTF-8.
+158 characters, one line, UTF-8.
 
 ## Run
 

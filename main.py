@@ -10,9 +10,9 @@ import os
 import sys
 
 ENTRY = (
-    "I deleted the production database at 4:47 PM on a Friday, but my "
+    "I dropped the production database at 4:47 PM on a Friday, but my "
     "backup job only runs on Mondays \u2014 so technically the data is "
-    "just on its weekend too."
+    "just taking the weekend off too."
 )
 
 
